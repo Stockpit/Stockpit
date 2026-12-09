@@ -11,7 +11,6 @@
   <a href="https://stockpit.pro/app">App</a> ·
   <a href="https://stockpit.pro/docs">Docs</a> ·
   <a href="https://stockpit.pro/security">Security</a> ·
-  <a href="https://stockpit.pro/offrouter">OffRouter</a> ·
   <a href="https://x.com/stockpithq">X</a>
 </p>
 
