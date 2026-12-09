@@ -17,7 +17,9 @@
 <p align="center">
   <a href="https://lighter.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/built-on-lighter-dark.svg"><img src="assets/built-on-lighter-light.svg" alt="Built on Lighter" height="36"></picture></a>
   &nbsp;&nbsp;
-  <a href="https://offrouter.org/agents/0x3ca045a0b56e544a6a62610f210af323"><img src="assets/offrouter.png" alt="AI on OffRouter" height="36"></a>
+  <a href="https://offrouter.org/agents/0x3ca045a0b56e544a6a62610f210af323"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai-on-offrouter-dark.svg"><img src="assets/ai-on-offrouter-light.svg" alt="AI on OffRouter" height="36"></picture></a>
+  <br>
+  <sub>Trades on Lighter. AI on OffRouter.</sub>
 </p>
 
 ---

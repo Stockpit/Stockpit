@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="701" height="192" viewBox="0 0 701 192" fill="none">
+  <path stroke="#fff" stroke-opacity=".9" stroke-width="2.41" d="M26.91 1.205H1.207v189.59H26.91M673.25 1.205h25.704v189.59H673.25"/>
+  <path stroke="#fff" stroke-opacity=".22" stroke-width=".803" d="M39.36 1.205H660.8M39.36 190.795H660.8"/>
+  <text x="50" y="115" fill="#fff" fill-opacity=".6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="500">AI on</text>
+  <g transform="translate(222 40) scale(0.35)" fill="#fff" stroke="#fff" stroke-width="18" stroke-linejoin="round">
+    <g transform="translate(-96 -96)">
+      <path d="M146 164 L238 120 L238 308 L146 352 Z" opacity="0.42"/>
+      <path d="M238 150 L270 214 L270 300 L238 262 Z" opacity="0.18" stroke="none"/>
+      <path d="M270 214 L366 168 L366 350 L270 396 Z"/>
+    </g>
+  </g>
+  <text x="352" y="122" fill="#fff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-1.5">OffRouter</text>
+</svg>
