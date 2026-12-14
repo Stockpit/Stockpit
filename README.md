@@ -11,7 +11,13 @@
   <a href="https://stockpit.pro/app">App</a> ·
   <a href="https://stockpit.pro/docs">Docs</a> ·
   <a href="https://stockpit.pro/security">Security</a> ·
+  <a href="https://stockpit.pro/token">$STOCKPIT</a> ·
   <a href="https://x.com/stockpithq">X</a>
+</p>
+
+<p align="center">
+  <b>$STOCKPIT</b> on Robinhood Chain: <code>0x8D059B48950DC9F9B7A21648cd390eCd023b7DE7</code><br>
+  <sub>The only contract. Check it on <a href="https://robinhoodchain.blockscout.com/token/0x8D059B48950DC9F9B7A21648cd390eCd023b7DE7">Blockscout</a> or <a href="https://ponsfamily.com/launchpad/0x8D059B48950DC9F9B7A21648cd390eCd023b7DE7">Pons</a>.</sub>
 </p>
 
 <p align="center">
